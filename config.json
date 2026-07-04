@@ -254,7 +254,7 @@
     "netqpackagename": "com.tradetu.trendingapps.vehicleregistrationdetails",
     "netqversioncode": "164",
     "netqversionname": "1.0.1.164",
-    "unlock_enabled": true,
+    "unlock_enabled": false,
     "history_unlock_enabled": false,
     "rc_unlock_ad_count": 2,
     "dl_unlock_ad_count": 2,
