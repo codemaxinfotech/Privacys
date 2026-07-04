@@ -9,7 +9,7 @@
     ],
     "providers": {
       "admob": {
-        "enabled": true,
+        "enabled": false,
         "app_open": {
           "enabled": true,
           "ad_unit_id": "ca-app-pub-7609438153891741/8215577145"
@@ -20,27 +20,27 @@
             "ad_unit_id": "ca-app-pub-7609438153891741/7853725853"
           },
           "home": {
-            "enabled": true,
+            "enabled": false,
             "ad_unit_id": "ca-app-pub-7609438153891741/5780985494"
           },
           "search": {
-            "enabled": true,
+            "enabled": false,
             "ad_unit_id": "ca-app-pub-7609438153891741/6822604426"
           },
           "detail": {
-            "enabled": true,
+            "enabled": false,
             "ad_unit_id": "ca-app-pub-7609438153891741/9754837170"
           },
           "dl_detail": {
-            "enabled": true,
+            "enabled": false,
             "ad_unit_id": "ca-app-pub-7609438153891741/9327461767"
           },
           "history": {
-            "enabled": true,
+            "enabled": false,
             "ad_unit_id": "ca-app-pub-7609438153891741/2098784995"
           },
           "profile": {
-            "enabled": true,
+            "enabled": false,
             "ad_unit_id": "ca-app-pub-7609438153891741/6853341661"
           }
         },
@@ -73,7 +73,7 @@
         }
       },
       "meta": {
-        "enabled": false,
+        "enabled": true,
         "banner": {
           "home_main": {
             "enabled": true,
