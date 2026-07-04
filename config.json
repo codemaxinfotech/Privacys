@@ -259,6 +259,7 @@
     "rc_unlock_ad_count": 2,
     "dl_unlock_ad_count": 2,
     "challan_skey": "P@$$w0rdS3cr3tKey!23",
-    "challan_image_url": "https://raw.githubusercontent.com/codemaxinfotech/Privacys/main/images/challan-card-1782015448107.webp"
+    "challan_image_url": "https://raw.githubusercontent.com/codemaxinfotech/Privacys/main/images/challan-card-1782015448107.webp",
+    "learn_api_base_url": "https://vehicleinfo-admin.web.app"
   }
 }
