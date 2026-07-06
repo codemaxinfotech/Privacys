@@ -109,13 +109,15 @@
           "enabled": true,
           "frequency": 2,
           "search": {
-            "placement_id": "3902462033390284_3902469603389527"
+            "placement_id": "3902462033390284_3902469603389527",
+            "enabled": true
           }
         },
         "rewarded": {
           "enabled": true,
           "search": {
-            "placement_id": "3902462033390284_3929171080719379"
+            "placement_id": "3902462033390284_3929171080719379",
+            "enabled": true
           }
         },
         "native": {
