@@ -52,10 +52,10 @@
           }
         },
         "rewarded": {
-          "enabled": false,
+          "enabled": true,
           "search": {
             "ad_unit_id": "ca-app-pub-7609438153891741/4474590334",
-            "enabled": false
+            "enabled": true
           }
         },
         "native": {
@@ -74,7 +74,7 @@
         }
       },
       "meta": {
-        "enabled": true,
+        "enabled": false,
         "banner": {
           "home_main": {
             "enabled": true,
