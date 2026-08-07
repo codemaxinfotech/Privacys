@@ -186,8 +186,8 @@
         }
       },
       "ironsource": {
-        "enabled": false,
-        "app_key": "2676ca76d",
+        "enabled": true,
+        "app_key": "270ebcc7d",
         "banner": {
           "home": {
             "enabled": false,
@@ -215,20 +215,22 @@
           },
           "home_main": {
             "enabled": true,
-            "ad_unit_id": "8vve792i0oi1e3sb"
+            "ad_unit_id": "h4wfym3nkx719ru1"
           }
         },
         "interstitial": {
           "enabled": true,
           "frequency": 2,
           "search": {
-            "ad_unit_id": "uj8ro7p3r0kj7cm2"
+            "ad_unit_id": "6nuq24gxnrrc5gdu",
+            "enabled": true
           }
         },
         "rewarded": {
           "enabled": true,
           "search": {
-            "ad_unit_id": "p2e4ieso922ks86y"
+            "ad_unit_id": "q6y39dwlds8ftitp",
+            "enabled": true
           }
         },
         "native": {
