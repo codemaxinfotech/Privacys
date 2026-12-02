@@ -60,7 +60,7 @@
         },
         "native": {
           "home": {
-            "enabled": false,
+            "enabled": true,
             "ad_unit_id": "ca-app-pub-7609438153891741/5787672003"
           },
           "loading": {
