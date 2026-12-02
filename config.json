@@ -46,7 +46,7 @@
         },
         "interstitial": {
           "enabled": true,
-          "frequency": 2,
+          "frequency": 1,
           "search": {
             "ad_unit_id": "ca-app-pub-7609438153891741/5540259995"
           }
@@ -279,6 +279,11 @@
     "learn_api_base_url": "https://api.vehicleinfo.store",
     "challan_cost": 30,
     "rc_cost": 30,
-    "dl_cost": 30
+    "dl_cost": 30,
+    "inter_first_after": 1,
+    "inter_min_gap_sec": 40,
+    "inter_session_cap": 8,
+    "inter_daily_cap": 25,
+    "inter_first_session_free": false
   }
 }
