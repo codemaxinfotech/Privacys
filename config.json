@@ -70,6 +70,18 @@
           "detail": {
             "enabled": true,
             "ad_unit_id": "ca-app-pub-7609438153891741/6293555578"
+          },
+          "learn": {
+            "ad_unit_id": "ca-app-pub-7609438153891741/7623108523",
+            "enabled": true
+          },
+          "tools": {
+            "ad_unit_id": "ca-app-pub-7609438153891741/4835881823",
+            "enabled": true
+          },
+          "calc": {
+            "ad_unit_id": "ca-app-pub-7609438153891741/6360716489",
+            "enabled": true
           }
         }
       },
