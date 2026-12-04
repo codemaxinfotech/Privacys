@@ -285,6 +285,7 @@
     "inter_min_gap_sec": 25,
     "inter_session_cap": 2,
     "inter_daily_cap": 5,
-    "inter_first_session_free": false
+    "inter_first_session_free": false,
+    "app_open_min_interval_sec": 60
   }
 }
