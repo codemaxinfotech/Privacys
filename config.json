@@ -85,6 +85,12 @@
             "ad_unit_id": "ca-app-pub-7609438153891741/6360716489",
             "enabled": true
           }
+        },
+        "rewarded_interstitial": {
+          "enabled": true,
+          "search": {
+            "ad_unit_id": "ca-app-pub-7609438153891741/7426525765"
+          }
         }
       },
       "meta": {
@@ -290,6 +296,7 @@
     "app_open_min_interval_sec": 0,
     "ltv_thresholds": "0.01,0.02,0.05,0.1",
     "inter_always_triggers": "search_open,rc,dl,challan",
-    "ad_reward_coins": 20
+    "ad_reward_coins": 20,
+    "unlock_use_rewarded": true
   }
 }
