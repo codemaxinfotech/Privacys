@@ -83,6 +83,10 @@
           "calc": {
             "ad_unit_id": "ca-app-pub-7609438153891741/6360716489",
             "enabled": true
+          },
+          "fullscreen": {
+            "enabled": true,
+            "ad_unit_id": "ca-app-pub-7609438153891741/4839890874"
           }
         }
       },
