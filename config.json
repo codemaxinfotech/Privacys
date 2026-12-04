@@ -61,7 +61,8 @@
         "native": {
           "home": {
             "enabled": true,
-            "ad_unit_id": "ca-app-pub-7609438153891741/5787672003"
+            "ad_unit_id": "ca-app-pub-7609438153891741/5787672003",
+            "type": "native_banner"
           },
           "loading": {
             "enabled": true,
