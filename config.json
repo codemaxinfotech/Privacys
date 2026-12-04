@@ -77,7 +77,8 @@
           },
           "tools": {
             "ad_unit_id": "ca-app-pub-7609438153891741/4835881823",
-            "enabled": true
+            "enabled": true,
+            "type": "native_horizontal"
           },
           "calc": {
             "ad_unit_id": "ca-app-pub-7609438153891741/6360716489",
