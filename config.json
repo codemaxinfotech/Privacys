@@ -283,10 +283,10 @@
     "dl_cost": 30,
     "inter_first_after": 1,
     "inter_min_gap_sec": 25,
-    "inter_session_cap": 3,
-    "inter_daily_cap": 8,
-    "inter_first_session_free": true,
-    "app_open_min_interval_sec": 60,
+    "inter_session_cap": 6,
+    "inter_daily_cap": 15,
+    "inter_first_session_free": false,
+    "app_open_min_interval_sec": 30,
     "ltv_thresholds": "0.01,0.02,0.05,0.1"
   }
 }
