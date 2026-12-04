@@ -274,14 +274,14 @@
     "netqversionname": "1.0.1.164",
     "unlock_enabled": true,
     "history_unlock_enabled": false,
-    "rc_unlock_ad_count": 2,
-    "dl_unlock_ad_count": 2,
+    "rc_unlock_ad_count": 3,
+    "dl_unlock_ad_count": 3,
     "challan_skey": "P@$$w0rdS3cr3tKey!23",
     "challan_image_url": "https://raw.githubusercontent.com/codemaxinfotech/Privacys/main/images/challan-card-1782015448107.webp",
     "learn_api_base_url": "https://api.vehicleinfo.store",
-    "challan_cost": 30,
-    "rc_cost": 30,
-    "dl_cost": 30,
+    "challan_cost": 50,
+    "rc_cost": 50,
+    "dl_cost": 50,
     "inter_first_after": 1,
     "inter_min_gap_sec": 10,
     "inter_session_cap": 0,
@@ -289,6 +289,7 @@
     "inter_first_session_free": false,
     "app_open_min_interval_sec": 0,
     "ltv_thresholds": "0.01,0.02,0.05,0.1",
-    "inter_always_triggers": "search_open,rc,dl,challan"
+    "inter_always_triggers": "search_open,rc,dl,challan",
+    "ad_reward_coins": 20
   }
 }
