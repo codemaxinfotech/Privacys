@@ -297,6 +297,6 @@
     "ltv_thresholds": "0.01,0.02,0.05,0.1",
     "inter_always_triggers": "search_open,rc,dl,challan",
     "ad_reward_coins": 20,
-    "unlock_use_rewarded": true
+    "unlock_use_rewarded": false
   }
 }
