@@ -279,7 +279,7 @@
     "netqversioncode": "164",
     "netqversionname": "1.0.1.164",
     "unlock_enabled": true,
-    "history_unlock_enabled": false,
+    "history_unlock_enabled": true,
     "rc_unlock_ad_count": 2,
     "dl_unlock_ad_count": 2,
     "challan_skey": "P@$$w0rdS3cr3tKey!23",
