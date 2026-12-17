@@ -83,7 +83,8 @@
           },
           "calc": {
             "ad_unit_id": "ca-app-pub-7609438153891741/6360716489",
-            "enabled": true
+            "enabled": true,
+            "type": "native_banner"
           }
         },
         "rewarded_interstitial": {
