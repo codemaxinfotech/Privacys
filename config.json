@@ -62,7 +62,7 @@
           "home": {
             "enabled": true,
             "ad_unit_id": "ca-app-pub-7609438153891741/5787672003",
-            "type": "medium_rectangle"
+            "type": "native"
           },
           "loading": {
             "enabled": true,
@@ -79,7 +79,7 @@
           "tools": {
             "ad_unit_id": "ca-app-pub-7609438153891741/4835881823",
             "enabled": true,
-            "type": "native_horizontal"
+            "type": "native"
           },
           "calc": {
             "ad_unit_id": "ca-app-pub-7609438153891741/6360716489",
