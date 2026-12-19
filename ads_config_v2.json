@@ -121,6 +121,9 @@
     ],
     "challan_bottom": [
       "native_large"
+    ],
+    "traffic_rules_bottom": [
+      "native_large"
     ]
   },
   "ad_unit_ids": {
@@ -391,6 +394,9 @@
         "native_large"
       ],
       "challan_bottom": [
+        "native_large"
+      ],
+      "traffic_rules_bottom": [
         "native_large"
       ]
     },
