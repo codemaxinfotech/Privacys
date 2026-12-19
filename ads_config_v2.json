@@ -73,6 +73,9 @@
     ],
     "exam_result_top": [
       "off"
+    ],
+    "home_center": [
+      "native_medium"
     ]
   },
   "ad_unit_ids": {
@@ -296,6 +299,9 @@
       ],
       "exam_result_top": [
         "native_small"
+      ],
+      "home_center": [
+        "native_medium"
       ]
     },
     "ads": {
