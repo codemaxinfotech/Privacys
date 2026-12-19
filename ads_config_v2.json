@@ -33,7 +33,7 @@
       "native_medium"
     ],
     "onboarding": [
-      "native"
+      "native_small"
     ]
   },
   "ad_unit_ids": {
@@ -217,7 +217,7 @@
         "native_medium"
       ],
       "onboarding": [
-        "native"
+        "native_small"
       ]
     },
     "ads": {
