@@ -82,6 +82,12 @@
     ],
     "traffic_rules_center": [
       "native_medium"
+    ],
+    "traffic_signs_center": [
+      "native_medium"
+    ],
+    "prepare_center": [
+      "native_medium"
     ]
   },
   "ad_unit_ids": {
@@ -313,6 +319,12 @@
         "native_medium"
       ],
       "traffic_rules_center": [
+        "native_medium"
+      ],
+      "traffic_signs_center": [
+        "native_medium"
+      ],
+      "prepare_center": [
         "native_medium"
       ]
     },
