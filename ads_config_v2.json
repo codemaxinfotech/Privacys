@@ -88,6 +88,12 @@
     ],
     "prepare_center": [
       "native_medium"
+    ],
+    "profile_center": [
+      "native_medium"
+    ],
+    "saved_center": [
+      "native_medium"
     ]
   },
   "ad_unit_ids": {
@@ -325,6 +331,12 @@
         "native_medium"
       ],
       "prepare_center": [
+        "native_medium"
+      ],
+      "profile_center": [
+        "native_medium"
+      ],
+      "saved_center": [
         "native_medium"
       ]
     },
