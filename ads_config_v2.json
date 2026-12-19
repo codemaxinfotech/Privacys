@@ -97,6 +97,12 @@
     ],
     "history_center": [
       "native_medium"
+    ],
+    "exam_result_center": [
+      "native_medium"
+    ],
+    "search_center": [
+      "native_medium"
     ]
   },
   "ad_unit_ids": {
@@ -343,6 +349,12 @@
         "native_medium"
       ],
       "history_center": [
+        "native_medium"
+      ],
+      "exam_result_center": [
+        "native_medium"
+      ],
+      "search_center": [
         "native_medium"
       ]
     },
