@@ -142,6 +142,9 @@
     ],
     "exam_forward_ads": [
       "off"
+    ],
+    "exam_top": [
+      "native_small"
     ]
   },
   "ad_unit_ids": {
@@ -557,6 +560,9 @@
       ],
       "exam_forward_ads": [
         "off"
+      ],
+      "exam_top": [
+        "native_small"
       ]
     },
     "ads": {
