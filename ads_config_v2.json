@@ -139,6 +139,9 @@
     ],
     "history_bottom": [
       "native_large"
+    ],
+    "exam_forward_ads": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -551,6 +554,9 @@
       ],
       "history_bottom": [
         "native_large"
+      ],
+      "exam_forward_ads": [
+        "off"
       ]
     },
     "ads": {
