@@ -292,7 +292,7 @@
   "test": {
     "config": {
       "splash_ads": [
-        "native"
+        "open"
       ],
       "forward_ads": [
         "fs"
