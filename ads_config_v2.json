@@ -234,6 +234,9 @@
       ],
       "native_saved_center": [
         "ca-app-pub-7609438153891741/4283229358"
+      ],
+      "native_history_center": [
+        "ca-app-pub-7609438153891741/2886387200"
       ]
     },
     "reward": {
@@ -535,6 +538,9 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_saved_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_history_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
