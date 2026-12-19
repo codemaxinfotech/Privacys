@@ -53,6 +53,11 @@
         "ca-app-pub-7609438153891741/8215577145"
       ]
     },
+    "banner": {
+      "banner_main_bottom": [
+        "ca-app-pub-7609438153891741/7853725853"
+      ]
+    },
     "fsads": {
       "fs_home_forward": [
         "ca-app-pub-7609438153891741/2580029788"
@@ -105,11 +110,6 @@
         "ca-app-pub-7609438153891741/5787672003"
       ]
     },
-    "banner": {
-      "banner_main_bottom": [
-        "ca-app-pub-7609438153891741/7853725853"
-      ]
-    },
     "reward": {
       "rewarded_unlock": [
         "ca-app-pub-7609438153891741/4474590334"
@@ -123,7 +123,8 @@
       "rewarded_interstitial_coins": [
         "ca-app-pub-7609438153891741/9668182313"
       ]
-    }
+    },
+    "web": {}
   },
   "test_device_ids": [
     "B4B4E16E557B7233F5CFFED447976829",
@@ -135,6 +136,171 @@
       "incoming": false,
       "outgoing": false,
       "missed": false
+    }
+  },
+  "events": [
+    "splash_screen",
+    "main_screen",
+    "language_screen",
+    "onboarding_screen",
+    "intro_premium_screen",
+    "home_screen",
+    "search_screen",
+    "challan_input_screen",
+    "profile_screen",
+    "coins_screen",
+    "learn_screen",
+    "tools_screen",
+    "unlock_screen",
+    "saved_screen",
+    "history_screen",
+    "premium_screen",
+    "learn_exam_screen",
+    "learn_prepare_screen",
+    "learn_traffic_rules_screen",
+    "learn_traffic_signs_screen",
+    "tools_emi_calc_screen",
+    "tools_loan_calc_screen",
+    "tools_fuel_calc_screen",
+    "tools_mileage_calc_screen",
+    "tools_gst_calc_screen",
+    "tools_sip_calc_screen",
+    "tools_fd_calc_screen",
+    "tools_ppf_calc_screen",
+    "tools_age_calc_screen",
+    "tools_vehicle_expenses_screen",
+    "loading_rc_screen",
+    "loading_dl_screen",
+    "challan_loading_screen",
+    "detail_screen",
+    "dl_detail_screen",
+    "challan_screen",
+    "not_found_screen"
+  ],
+  "inhouse": [],
+  "app": {
+    "appVersion": 1,
+    "isActive": true,
+    "policyUrl": null,
+    "termsUrl": null
+  },
+  "test": {
+    "config": {
+      "splash_ads": [
+        "native"
+      ],
+      "forward_ads": [
+        "fs"
+      ],
+      "backward_ads": [
+        "off"
+      ],
+      "resume_ad_enabled": true,
+      "ads_cooldown_seconds": 10,
+      "ad_load_timeout_seconds": 8,
+      "main_bottom": [
+        "banner_anchored"
+      ],
+      "detail": [
+        "native"
+      ],
+      "dl_detail": [
+        "native"
+      ],
+      "learn": [
+        "native"
+      ],
+      "tools": [
+        "native"
+      ],
+      "calc": [
+        "native"
+      ],
+      "onboarding": [
+        "native"
+      ]
+    },
+    "ads": {
+      "open": {
+        "open_enter_splash": [
+          "ca-app-pub-3940256099942544/9257395921"
+        ],
+        "open_resume": [
+          "ca-app-pub-3940256099942544/9257395921"
+        ]
+      },
+      "banner": {
+        "banner_main_bottom": [
+          "ca-app-pub-3940256099942544/9214589741"
+        ]
+      },
+      "fsads": {
+        "fs_home_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_search_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_not_found_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_tools_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_learn_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_onboarding_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_exam_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_traffic_rules_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_traffic_signs_forward": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ],
+        "fs_unlock": [
+          "ca-app-pub-3940256099942544/1033173712"
+        ]
+      },
+      "ntv": {
+        "native_detail": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_dl_detail": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_learn": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_tools": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_calc": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_onboarding": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ]
+      },
+      "reward": {
+        "rewarded_unlock": [
+          "ca-app-pub-3940256099942544/5224354917"
+        ],
+        "rewarded_coins": [
+          "ca-app-pub-3940256099942544/5224354917"
+        ],
+        "rewarded_interstitial_unlock": [
+          "ca-app-pub-3940256099942544/5354046379"
+        ],
+        "rewarded_interstitial_coins": [
+          "ca-app-pub-3940256099942544/5354046379"
+        ]
+      },
+      "web": {}
     }
   }
 }
