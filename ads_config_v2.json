@@ -136,6 +136,9 @@
     ],
     "saved_bottom": [
       "native_large"
+    ],
+    "history_bottom": [
+      "native_large"
     ]
   },
   "ad_unit_ids": {
@@ -421,6 +424,9 @@
         "native_large"
       ],
       "saved_bottom": [
+        "native_large"
+      ],
+      "history_bottom": [
         "native_large"
       ]
     },
