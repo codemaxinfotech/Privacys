@@ -15,7 +15,7 @@
     "ads_cooldown_seconds": 10,
     "ad_load_timeout_seconds": 8,
     "main_bottom": [
-      "banner_anchored"
+      "banner_small"
     ],
     "detail": [
       "native_large"
@@ -199,7 +199,7 @@
       "ads_cooldown_seconds": 10,
       "ad_load_timeout_seconds": 8,
       "main_bottom": [
-        "native_small"
+        "banner_small"
       ],
       "detail": [
         "native_large"
