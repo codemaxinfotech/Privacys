@@ -264,6 +264,9 @@
       ],
       "native_traffic_rules_bottom": [
         "ca-app-pub-7609438153891741/2857953699"
+      ],
+      "native_traffic_signs_bottom": [
+        "ca-app-pub-7609438153891741/6633547174"
       ]
     },
     "reward": {
@@ -595,6 +598,9 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_traffic_rules_bottom": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_traffic_signs_bottom": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
