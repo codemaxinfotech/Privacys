@@ -76,6 +76,12 @@
     ],
     "home_center": [
       "native_medium"
+    ],
+    "challan_center": [
+      "native_medium"
+    ],
+    "traffic_rules_center": [
+      "native_medium"
     ]
   },
   "ad_unit_ids": {
@@ -301,6 +307,12 @@
         "native_small"
       ],
       "home_center": [
+        "native_medium"
+      ],
+      "challan_center": [
+        "native_medium"
+      ],
+      "traffic_rules_center": [
         "native_medium"
       ]
     },
