@@ -23,7 +23,7 @@
     "dl_detail": [
       "native_large"
     ],
-    "learn": [
+    "learn_bottom": [
       "native_large"
     ],
     "tools": [
@@ -312,7 +312,7 @@
       "dl_detail": [
         "native_large"
       ],
-      "learn": [
+      "learn_bottom": [
         "native_large"
       ],
       "tools": [
