@@ -196,10 +196,10 @@
       ]
     },
     "ntv": {
-      "native_detail": [
+      "native_detail_center": [
         "ca-app-pub-7609438153891741/6293555578"
       ],
-      "native_dl_detail": [
+      "native_dl_detail_center": [
         "ca-app-pub-7609438153891741/9883804739"
       ],
       "native_learn_bottom": [
@@ -477,10 +477,10 @@
         ]
       },
       "ntv": {
-        "native_detail": [
+        "native_detail_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ],
-        "native_dl_detail": [
+        "native_dl_detail_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_learn_bottom": [
