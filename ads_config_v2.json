@@ -249,6 +249,12 @@
       ],
       "native_expenses_center": [
         "ca-app-pub-7609438153891741/2970147689"
+      ],
+      "native_home_bottom": [
+        "ca-app-pub-7609438153891741/1656552668"
+      ],
+      "native_detail_bottom": [
+        "ca-app-pub-7609438153891741/4304089271"
       ]
     },
     "reward": {
@@ -565,6 +571,12 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_expenses_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_home_bottom": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_detail_bottom": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
