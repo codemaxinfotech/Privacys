@@ -246,6 +246,9 @@
       ],
       "native_challan_input_center": [
         "ca-app-pub-7609438153891741/5408608767"
+      ],
+      "native_expenses_center": [
+        "ca-app-pub-7609438153891741/2970147689"
       ]
     },
     "reward": {
@@ -559,6 +562,9 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_challan_input_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_expenses_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
