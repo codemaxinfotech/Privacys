@@ -55,6 +55,12 @@
     ],
     "prepare_top": [
       "off"
+    ],
+    "tools_top": [
+      "off"
+    ],
+    "profile_top": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -259,6 +265,12 @@
         "native_small"
       ],
       "prepare_top": [
+        "native_small"
+      ],
+      "tools_top": [
+        "native_small"
+      ],
+      "profile_top": [
         "native_small"
       ]
     },
