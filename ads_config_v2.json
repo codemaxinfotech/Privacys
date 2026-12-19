@@ -61,6 +61,12 @@
     ],
     "profile_top": [
       "off"
+    ],
+    "learn_top": [
+      "off"
+    ],
+    "saved_top": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -271,6 +277,12 @@
         "native_small"
       ],
       "profile_top": [
+        "native_small"
+      ],
+      "learn_top": [
+        "native_small"
+      ],
+      "saved_top": [
         "native_small"
       ]
     },
