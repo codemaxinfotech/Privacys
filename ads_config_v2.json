@@ -219,6 +219,12 @@
       ],
       "native_challan_center": [
         "ca-app-pub-7609438153891741/2969634333"
+      ],
+      "native_traffic_rules_center": [
+        "ca-app-pub-7609438153891741/9750665106"
+      ],
+      "native_traffic_signs_center": [
+        "ca-app-pub-7609438153891741/5596311020"
       ]
     },
     "reward": {
@@ -505,6 +511,12 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_challan_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_traffic_rules_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_traffic_signs_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
