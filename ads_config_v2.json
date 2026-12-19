@@ -34,6 +34,9 @@
     ],
     "onboarding": [
       "native_small"
+    ],
+    "home_top": [
+      "native_medium"
     ]
   },
   "ad_unit_ids": {
@@ -217,6 +220,9 @@
         "native_medium"
       ],
       "onboarding": [
+        "native_small"
+      ],
+      "home_top": [
         "native_small"
       ]
     },
