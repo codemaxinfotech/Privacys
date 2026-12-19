@@ -40,6 +40,9 @@
     ],
     "detail_top": [
       "off"
+    ],
+    "dl_detail_top": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -229,6 +232,9 @@
         "native_small"
       ],
       "detail_top": [
+        "native_small"
+      ],
+      "dl_detail_top": [
         "native_small"
       ]
     },
