@@ -213,6 +213,9 @@
       ],
       "native_onboarding": [
         "ca-app-pub-7609438153891741/5787672003"
+      ],
+      "native_home_center": [
+        "ca-app-pub-7609438153891741/4390527216"
       ]
     },
     "reward": {
@@ -493,6 +496,9 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_onboarding": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_home_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
