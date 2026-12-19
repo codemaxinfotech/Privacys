@@ -112,6 +112,9 @@
     ],
     "home_bottom": [
       "native_large"
+    ],
+    "detail_bottom": [
+      "native_large"
     ]
   },
   "ad_unit_ids": {
@@ -373,6 +376,9 @@
         "native_medium"
       ],
       "home_bottom": [
+        "native_large"
+      ],
+      "detail_bottom": [
         "native_large"
       ]
     },
