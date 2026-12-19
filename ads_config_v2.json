@@ -225,6 +225,9 @@
       ],
       "native_traffic_signs_center": [
         "ca-app-pub-7609438153891741/5596311020"
+      ],
+      "native_prepare_center": [
+        "ca-app-pub-7609438153891741/1764363870"
       ]
     },
     "reward": {
@@ -517,6 +520,9 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_traffic_signs_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_prepare_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
