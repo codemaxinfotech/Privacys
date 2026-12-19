@@ -17,7 +17,7 @@
     "main_bottom": [
       "banner_small"
     ],
-    "detail": [
+    "detail_center": [
       "native_large"
     ],
     "dl_detail": [
@@ -306,7 +306,7 @@
       "main_bottom": [
         "native_small"
       ],
-      "detail": [
+      "detail_center": [
         "native_large"
       ],
       "dl_detail": [
