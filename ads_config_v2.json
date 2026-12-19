@@ -161,6 +161,9 @@
     "banner": {
       "banner_main_bottom": [
         "ca-app-pub-7609438153891741/7853725853"
+      ],
+      "banner_home_center": [
+        "ca-app-pub-7609438153891741/5780985494"
       ]
     },
     "fsads": {
@@ -507,6 +510,9 @@
       },
       "banner": {
         "banner_main_bottom": [
+          "ca-app-pub-3940256099942544/9214589741"
+        ],
+        "banner_home_center": [
           "ca-app-pub-3940256099942544/9214589741"
         ]
       },
