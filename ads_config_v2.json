@@ -37,6 +37,9 @@
     ],
     "home_top": [
       "off"
+    ],
+    "detail_top": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -223,6 +226,9 @@
         "native_small"
       ],
       "home_top": [
+        "native_small"
+      ],
+      "detail_top": [
         "native_small"
       ]
     },
