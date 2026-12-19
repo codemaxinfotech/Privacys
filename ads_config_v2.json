@@ -173,6 +173,9 @@
       ],
       "banner_dl_detail_center": [
         "ca-app-pub-7609438153891741/9327461767"
+      ],
+      "banner_profile_center": [
+        "ca-app-pub-7609438153891741/6853341661"
       ]
     },
     "fsads": {
@@ -531,6 +534,9 @@
           "ca-app-pub-3940256099942544/9214589741"
         ],
         "banner_dl_detail_center": [
+          "ca-app-pub-3940256099942544/9214589741"
+        ],
+        "banner_profile_center": [
           "ca-app-pub-3940256099942544/9214589741"
         ]
       },
