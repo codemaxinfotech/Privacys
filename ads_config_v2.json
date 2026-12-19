@@ -43,6 +43,12 @@
     ],
     "dl_detail_top": [
       "off"
+    ],
+    "challan_top": [
+      "off"
+    ],
+    "traffic_rules_top": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -235,6 +241,12 @@
         "native_small"
       ],
       "dl_detail_top": [
+        "native_small"
+      ],
+      "challan_top": [
+        "native_small"
+      ],
+      "traffic_rules_top": [
         "native_small"
       ]
     },
