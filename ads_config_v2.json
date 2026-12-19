@@ -270,6 +270,12 @@
       ],
       "native_tools_bottom": [
         "ca-app-pub-7609438153891741/7124501762"
+      ],
+      "native_profile_bottom": [
+        "ca-app-pub-7609438153891741/5320465507"
+      ],
+      "native_saved_bottom": [
+        "ca-app-pub-7609438153891741/1544872026"
       ]
     },
     "reward": {
@@ -607,6 +613,12 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_tools_bottom": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_profile_bottom": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_saved_bottom": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
