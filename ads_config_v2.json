@@ -240,6 +240,12 @@
       ],
       "native_exam_result_center": [
         "ca-app-pub-7609438153891741/2935167286"
+      ],
+      "native_search_center": [
+        "ca-app-pub-7609438153891741/9451282208"
+      ],
+      "native_challan_input_center": [
+        "ca-app-pub-7609438153891741/5408608767"
       ]
     },
     "reward": {
@@ -547,6 +553,12 @@
           "ca-app-pub-3940256099942544/2247696110"
         ],
         "native_exam_result_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_search_center": [
+          "ca-app-pub-3940256099942544/2247696110"
+        ],
+        "native_challan_input_center": [
           "ca-app-pub-3940256099942544/2247696110"
         ]
       },
