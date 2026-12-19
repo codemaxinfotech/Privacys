@@ -130,6 +130,12 @@
     ],
     "tools_bottom": [
       "native_large"
+    ],
+    "profile_bottom": [
+      "native_large"
+    ],
+    "saved_bottom": [
+      "native_large"
     ]
   },
   "ad_unit_ids": {
@@ -409,6 +415,12 @@
         "native_large"
       ],
       "tools_bottom": [
+        "native_large"
+      ],
+      "profile_bottom": [
+        "native_large"
+      ],
+      "saved_bottom": [
         "native_large"
       ]
     },
