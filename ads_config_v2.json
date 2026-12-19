@@ -103,6 +103,15 @@
     ],
     "search_center": [
       "native_medium"
+    ],
+    "challan_input_center": [
+      "native_medium"
+    ],
+    "expenses_center": [
+      "native_medium"
+    ],
+    "home_bottom": [
+      "native_large"
     ]
   },
   "ad_unit_ids": {
@@ -356,6 +365,15 @@
       ],
       "search_center": [
         "native_medium"
+      ],
+      "challan_input_center": [
+        "native_medium"
+      ],
+      "expenses_center": [
+        "native_medium"
+      ],
+      "home_bottom": [
+        "native_large"
       ]
     },
     "ads": {
