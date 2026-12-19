@@ -94,6 +94,9 @@
     ],
     "saved_center": [
       "native_medium"
+    ],
+    "history_center": [
+      "native_medium"
     ]
   },
   "ad_unit_ids": {
@@ -337,6 +340,9 @@
         "native_medium"
       ],
       "saved_center": [
+        "native_medium"
+      ],
+      "history_center": [
         "native_medium"
       ]
     },
