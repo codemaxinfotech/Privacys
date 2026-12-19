@@ -67,6 +67,12 @@
     ],
     "saved_top": [
       "off"
+    ],
+    "history_top": [
+      "off"
+    ],
+    "exam_result_top": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -283,6 +289,12 @@
         "native_small"
       ],
       "saved_top": [
+        "native_small"
+      ],
+      "history_top": [
+        "native_small"
+      ],
+      "exam_result_top": [
         "native_small"
       ]
     },
