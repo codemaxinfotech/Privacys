@@ -29,7 +29,7 @@
     "tools_center": [
       "native_medium"
     ],
-    "calc": [
+    "calc_center": [
       "native_medium"
     ],
     "onboarding": [
@@ -318,7 +318,7 @@
       "tools_center": [
         "native_medium"
       ],
-      "calc": [
+      "calc_center": [
         "native_medium"
       ],
       "onboarding": [
