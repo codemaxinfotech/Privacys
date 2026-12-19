@@ -20,13 +20,13 @@
     "detail_center": [
       "native_large"
     ],
-    "dl_detail": [
+    "dl_detail_center": [
       "native_large"
     ],
     "learn_bottom": [
       "native_large"
     ],
-    "tools": [
+    "tools_center": [
       "native_medium"
     ],
     "calc": [
@@ -309,13 +309,13 @@
       "detail_center": [
         "native_large"
       ],
-      "dl_detail": [
+      "dl_detail_center": [
         "native_large"
       ],
       "learn_bottom": [
         "native_large"
       ],
-      "tools": [
+      "tools_center": [
         "native_medium"
       ],
       "calc": [
