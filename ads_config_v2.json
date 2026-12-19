@@ -49,6 +49,12 @@
     ],
     "traffic_rules_top": [
       "off"
+    ],
+    "traffic_signs_top": [
+      "off"
+    ],
+    "prepare_top": [
+      "off"
     ]
   },
   "ad_unit_ids": {
@@ -247,6 +253,12 @@
         "native_small"
       ],
       "traffic_rules_top": [
+        "native_small"
+      ],
+      "traffic_signs_top": [
+        "native_small"
+      ],
+      "prepare_top": [
         "native_small"
       ]
     },
