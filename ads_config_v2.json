@@ -1,0 +1,140 @@
+{
+  "version": 2,
+  "ads_enabled": true,
+  "config": {
+    "splash_ads": [
+      "open"
+    ],
+    "forward_ads": [
+      "fs"
+    ],
+    "backward_ads": [
+      "off"
+    ],
+    "resume_ad_enabled": true,
+    "ads_cooldown_seconds": 10,
+    "ad_load_timeout_seconds": 8,
+    "main_bottom": [
+      "banner_anchored"
+    ],
+    "detail": [
+      "native"
+    ],
+    "dl_detail": [
+      "native"
+    ],
+    "learn": [
+      "native"
+    ],
+    "tools": [
+      "native"
+    ],
+    "calc": [
+      "native"
+    ],
+    "onboarding": [
+      "native"
+    ]
+  },
+  "ad_unit_ids": {
+    "banner": "ca-app-pub-7609438153891741/7853725853",
+    "interstitial": "ca-app-pub-7609438153891741/5540259995",
+    "app_open": "ca-app-pub-7609438153891741/8215577145",
+    "native": "ca-app-pub-7609438153891741/6293555578",
+    "rewarded": "ca-app-pub-7609438153891741/4474590334",
+    "rewarded_interstitial": "ca-app-pub-7609438153891741/7426525765"
+  },
+  "ads": {
+    "open": {
+      "open_enter_splash": [
+        "ca-app-pub-7609438153891741/2204946063"
+      ],
+      "open_resume": [
+        "ca-app-pub-7609438153891741/8215577145"
+      ]
+    },
+    "fsads": {
+      "fs_home_forward": [
+        "ca-app-pub-7609438153891741/2580029788"
+      ],
+      "fs_search_forward": [
+        "ca-app-pub-7609438153891741/5540259995"
+      ],
+      "fs_not_found_forward": [
+        "ca-app-pub-7609438153891741/1266948110"
+      ],
+      "fs_tools_forward": [
+        "ca-app-pub-7609438153891741/3479691252"
+      ],
+      "fs_learn_forward": [
+        "ca-app-pub-7609438153891741/9658086794"
+      ],
+      "fs_onboarding_forward": [
+        "ca-app-pub-7609438153891741/8826194739"
+      ],
+      "fs_exam_forward": [
+        "ca-app-pub-7609438153891741/6136131418"
+      ],
+      "fs_traffic_rules_forward": [
+        "ca-app-pub-7609438153891741/7513113061"
+      ],
+      "fs_traffic_signs_forward": [
+        "ca-app-pub-7609438153891741/5343437266"
+      ],
+      "fs_unlock": [
+        "ca-app-pub-7609438153891741/8905764983"
+      ]
+    },
+    "ntv": {
+      "native_detail": [
+        "ca-app-pub-7609438153891741/6293555578"
+      ],
+      "native_dl_detail": [
+        "ca-app-pub-7609438153891741/9883804739"
+      ],
+      "native_learn": [
+        "ca-app-pub-7609438153891741/7623108523"
+      ],
+      "native_tools": [
+        "ca-app-pub-7609438153891741/4835881823"
+      ],
+      "native_calc": [
+        "ca-app-pub-7609438153891741/6360716489"
+      ],
+      "native_onboarding": [
+        "ca-app-pub-7609438153891741/5787672003"
+      ]
+    },
+    "banner": {
+      "banner_main_bottom": [
+        "ca-app-pub-7609438153891741/7853725853"
+      ]
+    },
+    "reward": {
+      "rewarded_unlock": [
+        "ca-app-pub-7609438153891741/4474590334"
+      ],
+      "rewarded_coins": [
+        "ca-app-pub-7609438153891741/9700292705"
+      ],
+      "rewarded_interstitial_unlock": [
+        "ca-app-pub-7609438153891741/7426525765"
+      ],
+      "rewarded_interstitial_coins": [
+        "ca-app-pub-7609438153891741/9668182313"
+      ]
+    }
+  },
+  "test_device_ids": [
+    "B4B4E16E557B7233F5CFFED447976829",
+    "C02E0494519721247032B2D17A4BE656"
+  ],
+  "after_call": {
+    "enabled": false,
+    "call_types": {
+      "incoming": false,
+      "outgoing": false,
+      "missed": false
+    }
+  }
+}
