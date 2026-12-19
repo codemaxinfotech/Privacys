@@ -115,6 +115,12 @@
     ],
     "detail_bottom": [
       "native_large"
+    ],
+    "dl_detail_bottom": [
+      "native_large"
+    ],
+    "challan_bottom": [
+      "native_large"
     ]
   },
   "ad_unit_ids": {
@@ -379,6 +385,12 @@
         "native_large"
       ],
       "detail_bottom": [
+        "native_large"
+      ],
+      "dl_detail_bottom": [
+        "native_large"
+      ],
+      "challan_bottom": [
         "native_large"
       ]
     },
