@@ -301,7 +301,7 @@
     "unlock_use_rewarded": false,
     "paid_inter_frequency": 1,
     "paid_inter_first_after": 0,
-    "paid_inter_min_gap_sec": 10,
+    "paid_inter_min_gap_sec": 30,
     "paid_inter_session_cap": 0,
     "paid_inter_daily_cap": 50,
     "paid_inter_always_triggers": "search_open,rc,dl,challan,tool,learn",
