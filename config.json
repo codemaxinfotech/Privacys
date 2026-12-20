@@ -273,8 +273,8 @@
   },
   "appConfig": {
     "update_enabled": true,
-    "update_force_version_code": 39,
-    "update_flexible_version_code": 39,
+    "update_force_version_code": 40,
+    "update_flexible_version_code": 40,
     "privacy_policy_url": "https://vehicleinfo.store/privacy.html",
     "netqpackagename": "com.tradetu.trendingapps.vehicleregistrationdetails",
     "netqversioncode": "164",
