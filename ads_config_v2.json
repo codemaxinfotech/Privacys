@@ -185,6 +185,9 @@
       ],
       "banner_history_center": [
         "ca-app-pub-7609438153891741/2098784995"
+      ],
+      "banner_tools_bottom": [
+        "ca-app-pub-7609438153891741/9754837170"
       ]
     },
     "fsads": {
@@ -598,7 +601,8 @@
         ],
         "banner_history_center": [
           "ca-app-pub-3940256099942544/9214589741"
-        ]
+        ],
+        "banner_tools_bottom": []
       },
       "fsads": {
         "fs_home_forward": [
