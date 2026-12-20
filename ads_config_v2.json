@@ -36,7 +36,9 @@
       "native_small"
     ],
     "home_top": [
-      "native_small"
+      "banner_small",
+      "native_small",
+      "banner_medium"
     ],
     "detail_top": [
       "native_small"
