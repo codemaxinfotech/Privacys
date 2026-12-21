@@ -33,7 +33,8 @@
       "native_medium"
     ],
     "onboarding": [
-      "native_small"
+      "native_small",
+      "banner_small"
     ],
     "home_top": [
       "banner_small"
