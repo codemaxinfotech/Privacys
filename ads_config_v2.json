@@ -13,7 +13,7 @@
     ],
     "resume_ad_enabled": true,
     "ads_cooldown_seconds": 60,
-    "ad_load_timeout_seconds": 8,
+    "ad_load_timeout_seconds": 10,
     "main_bottom": [
       "banner_small"
     ],
