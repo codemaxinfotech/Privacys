@@ -298,7 +298,7 @@
     "ltv_thresholds": "0.01,0.02,0.05,0.1",
     "inter_always_triggers": "search_open,rc,dl,challan",
     "ad_reward_coins": 20,
-    "unlock_use_rewarded": false,
+    "unlock_use_rewarded": true,
     "paid_inter_frequency": 1,
     "paid_inter_first_after": 0,
     "paid_inter_min_gap_sec": 30,
