@@ -15,7 +15,7 @@
     "ads_cooldown_seconds": 60,
     "ad_load_timeout_seconds": 10,
     "main_bottom": [
-      "banner_small"
+      "banner_medium"
     ],
     "detail_center": [
       "banner_large"
